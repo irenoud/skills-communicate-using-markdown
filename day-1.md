@@ -1,0 +1,25 @@
+# Daily Learning
+
+- [ ] Check out the [github blog](https://github.blog/) for topic ideas.
+- [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
+- [ ] Convert my first blog post into an actual webpage.
+
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
+## Morning planning
+
+```bash
+ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output.mp4
+```
+
+## Review
+
+- thing to do
+- another thing to do
+
+1. Wake up
+2. Take your time
+3. Take your breakfast
+
+- [x] shut the door
+- [ ] close it
